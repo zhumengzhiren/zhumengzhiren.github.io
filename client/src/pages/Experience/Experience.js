@@ -67,7 +67,7 @@ function Experience() {
                                 </div>
                                 <div className="timeline-content">
                                     <div className="timeline-top-row">
-                                        <h3 className="timeline-role">Machine Learning System Researcher – S4AI Lab</h3>
+                                        <h3 className="timeline-role">Machine Learning System Researcher</h3>
                                         <span className="timeline-period">Aug 2025 – Present</span>
                                     </div>
                                     <span className="timeline-org">
@@ -76,7 +76,7 @@ function Experience() {
                                         </a>
                                     </span>
                                     <p className="timeline-description">
-                                        Supervised by{" "}
+                                        Advised by{" "}
                                         <a href="https://ugupta.com/" target="_blank" rel="noreferrer" className="highlight-link">
                                             Prof. Udit Gupta
                                         </a>
@@ -162,7 +162,7 @@ function Experience() {
                                 </div>
                                 <div className="timeline-content">
                                     <div className="timeline-top-row">
-                                        <h3 className="timeline-role">Researcher – Far Data Lab</h3>
+                                        <h3 className="timeline-role">Researcher</h3>
                                         <span className="timeline-period">Jan 2024 – May 2025</span>
                                     </div>
                                     <span className="timeline-org">
@@ -171,7 +171,7 @@ function Experience() {
                                         </a>
                                     </span>
                                     <p className="timeline-description">
-                                        Supervised by{" "}
+                                        Advised by{" "}
                                         <a href="https://qizhenzhang.me/" target="_blank" rel="noreferrer" className="highlight-link">
                                             Prof. Qizhen Zhang
                                         </a>
