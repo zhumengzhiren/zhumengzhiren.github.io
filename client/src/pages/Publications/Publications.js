@@ -62,6 +62,13 @@ function Publications() {
 
     const contributions = [
         {
+            repo: "Terminal-Bench",
+            repoUrl: "https://github.com/harbor-framework/adapters",
+            items: [
+                {text: "An InferenceBench adapter for Harbor, the official harness of Terminal-Bench 2.0: 12 tasks in which an agent deploys and optimizes an LLM inference server on one H100.", label: "PR #71", url: "https://github.com/harbor-framework/adapters/pull/71"},
+            ],
+        },
+        {
             repo: "LMCache",
             repoUrl: "https://github.com/LMCache/LMCache",
             items: [
@@ -87,13 +94,6 @@ function Publications() {
                 {text: "Made same-GPU data parallelism under MPS the default.", label: "PR #4302", url: "https://github.com/sgl-project/sglang-omni/pull/4302"},
             ],
         },
-        {
-            repo: "Terminal-Bench",
-            repoUrl: "https://github.com/harbor-framework/adapters",
-            items: [
-                {text: "An InferenceBench adapter for Harbor, the official harness of Terminal-Bench 2.0: 12 tasks in which an agent deploys and optimizes an LLM inference server on one H100.", label: "PR #71", url: "https://github.com/harbor-framework/adapters/pull/71"},
-            ],
-        },
     ];
 
     const renderAuthors = (authors) => {
@@ -116,7 +116,7 @@ function Publications() {
         <section>
             <Seo
                 title="Publications | Yuanfan Chen"
-                description="Publications by Yuanfan Chen on tail-aware LLM inference scheduling (ICML 2026) and DPU performance for cloud data processing (SoCC 2026), LLM serving under power caps (preprint), plus open-source contributions to LMCache, SGLang, SGLang-Omni, and Terminal-Bench."
+                description="Publications by Yuanfan Chen on tail-aware LLM inference scheduling (ICML 2026) and DPU performance for cloud data processing (SoCC 2026), LLM serving under power caps (preprint), plus open-source contributions to Terminal-Bench, LMCache, SGLang, and SGLang-Omni."
                 path="/publications"
             />
             <Container fluid className="pub-page">
